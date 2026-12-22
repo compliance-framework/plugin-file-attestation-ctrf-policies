@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/compliance-framework/plugin-file-attestation-ctrf-policies/compare/v0.2.2...v0.2.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#14](https://github.com/compliance-framework/plugin-file-attestation-ctrf-policies/issues/14)) ([61e93e6](https://github.com/compliance-framework/plugin-file-attestation-ctrf-policies/commit/61e93e69d4eef4616bc31cf1f032bb429ad4427a))
+
 ## [0.2.2](https://github.com/compliance-framework/plugin-file-attestation-ctrf-policies/compare/v0.2.1...v0.2.2) (2026-12-02)
 
 
